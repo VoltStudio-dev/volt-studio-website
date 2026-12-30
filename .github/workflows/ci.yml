@@ -16,8 +16,8 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with: { node-version: '22', cache: npm, cache-dependency-path: package-lock.json }
       - run: composer install --no-interaction --prefer-dist --no-progress
-      - run: cp .env.example .env && php artisan key:generate --force   # throwaway runner key only
-      - run: php artisan test
+      - run: cp .env.example .env && php artisan key:generate --force
       - run: npm ci
       - run: npx tsc --noEmit
-      - run: npm run build
+      - run: npm run build          # manifest now exists…
+      - run: php artisan test       # …so @vite in Blade resolves

@@ -1,0 +1,23 @@
+name: CI
+on:
+  pull_request:
+  push: { branches: [main] }
+permissions: { contents: read }
+concurrency: { group: "ci-${{ github.ref }}", cancel-in-progress: true }
+jobs:
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
+        with: { php-version: '8.4', extensions: 'sqlite3, mbstring, xml, curl, zip, intl', coverage: none }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with: { node-version: '22', cache: npm, cache-dependency-path: package-lock.json }
+      - run: composer install --no-interaction --prefer-dist --no-progress
+      - run: cp .env.example .env && php artisan key:generate --force
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run build          # manifest now exists…
+      - run: php artisan test       # …so @vite in Blade resolves

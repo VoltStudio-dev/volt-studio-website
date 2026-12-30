@@ -1,0 +1,46 @@
+name: Deploy
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: production, cancel-in-progress: false }
+jobs:
+  deploy:
+    name: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: production
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a
+        with: { php-version: '8.4', extensions: 'sqlite3, mbstring, xml, curl, zip, intl', coverage: none }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with: { node-version: '22', cache: npm, cache-dependency-path: package-lock.json }
+      - run: composer install --no-interaction --prefer-dist --no-progress
+      - run: cp .env.example .env && php artisan key:generate --force
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run build
+      - run: php artisan test
+      - name: Deploy to production
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ vars.DEPLOY_USER }}
+          DEPLOY_KNOWN_HOSTS: ${{ vars.DEPLOY_KNOWN_HOSTS }}
+          DEPLOY_URL: ${{ vars.DEPLOY_URL }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          D="$RUNNER_TEMP/ssh"; mkdir -p "$D"; chmod 700 "$D"
+          printf '%s\n' "$DEPLOY_SSH_KEY" > "$D/id"; chmod 600 "$D/id"
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > "$D/known_hosts"; chmod 644 "$D/known_hosts"
+          trap 'rm -rf "$D"' EXIT
+          SSH="ssh -i $D/id -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$D/known_hosts"
+          TGT="${DEPLOY_USER}@${DEPLOY_HOST}"
+          $SSH "$TGT" 'mkdir -p /var/backups/volt-studio/pre-deploy && sqlite3 /var/www/volt-studio/database/database.sqlite ".backup /var/backups/volt-studio/pre-deploy/pre-deploy-"$(date +%Y%m%d-%H%M%S)".sqlite"'
+          rsync -az --delete --exclude-from=deploy/rsync-excludes.txt \
+            -e "ssh -i $D/id -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$D/known_hosts" \
+            ./ "$TGT:/var/www/volt-studio/"
+          $SSH "$TGT" 'bash /var/www/volt-studio/deploy/deploy.sh'
+          curl --fail --retry 6 --retry-delay 5 --retry-connrefused "$DEPLOY_URL"

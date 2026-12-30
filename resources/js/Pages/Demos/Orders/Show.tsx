@@ -41,7 +41,7 @@ export default function OrdersShow({ order, allowedTransitions }: OrderShowProps
 
     return (
         <>
-            <SeoHead title={`${t('demo.titles.order_detail')} ${order.order_number}`} description={t('meta.demos.description')} noindex />
+            <SeoHead title={`${t('demo.titles.order_detail')} ${order.order_number}`} />
             <div className="demo-crumb">
                 <Link href={base}>{t('demo.titles.orders')}</Link>
                 <span>/</span>

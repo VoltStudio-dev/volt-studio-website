@@ -17,7 +17,7 @@ export default function DemosIndex({ demoSummary }: DemosIndexProps) {
 
     return (
         <>
-            <SeoHead title={t('meta.demos.title')} description={t('meta.demos.description')} />
+            <SeoHead title={t('meta.demos.title')} />
             <header className="page-header">
                 <div className="container">
                     <p className="eyebrow page-header__eyebrow">{t('home.demos.eyebrow')}</p>

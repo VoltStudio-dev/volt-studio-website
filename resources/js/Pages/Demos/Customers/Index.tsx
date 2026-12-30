@@ -65,7 +65,7 @@ export default function CustomersIndex({ customers, filters }: CustomersIndexPro
 
     return (
         <>
-            <SeoHead title={t('demo.titles.customers')} description={t('meta.demos.description')} noindex />
+            <SeoHead title={t('demo.titles.customers')} />
             <Flash />
             <div className="demo-head">
                 <div>

@@ -22,7 +22,7 @@ export default function Home({ demoPreview, previewTotalBam, services }: HomePro
 
     return (
         <>
-            <SeoHead title={t('meta.home.title')} description={t('meta.home.description')} />
+            <SeoHead title={t('meta.home.title')} />
 
             <section className="hero">
                 <div className="container hero__grid">

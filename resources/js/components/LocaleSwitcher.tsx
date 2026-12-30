@@ -27,7 +27,7 @@ export function LocaleSwitcher() {
                 preserveState={false}
                 onClick={(event) => stayOnCurrentLocale(event, bsPath)}
             >
-                BS
+                SR
             </Link>
             <Link
                 href={enPath}

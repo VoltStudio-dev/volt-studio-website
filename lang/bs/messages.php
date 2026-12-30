@@ -73,6 +73,7 @@ return [
             'title' => 'Kontakt',
             'description' => 'Napišite mi koji poslovni proces želite urediti ili automatizovati. Odgovaram lično.',
         ],
+        'image_alt' => 'Volt Studio — mali software studio iz Banje Luke: poslovne aplikacije, automatizacija i integracije.',
     ],
     'home' => [
         'hero' => [

@@ -68,7 +68,7 @@ export default function ReportsIndex({
 
     return (
         <>
-            <SeoHead title={t('demo.titles.reports')} description={t('meta.demos.description')} noindex />
+            <SeoHead title={t('demo.titles.reports')} />
             <Flash />
             <div className="demo-head">
                 <div>

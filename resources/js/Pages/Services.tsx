@@ -12,7 +12,7 @@ export default function Services() {
 
     return (
         <>
-            <SeoHead title={t('meta.services.title')} description={t('meta.services.description')} />
+            <SeoHead title={t('meta.services.title')} />
             <header className="page-header">
                 <div className="container">
                     <p className="eyebrow page-header__eyebrow">{t('nav.services')}</p>

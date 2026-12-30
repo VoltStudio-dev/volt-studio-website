@@ -38,7 +38,7 @@ export default function CustomersShow({ customer, orders }: CustomerShowProps) {
 
     return (
         <>
-            <SeoHead title={`${t('demo.titles.customer_detail')} ${customer.name}`} description={t('meta.demos.description')} noindex />
+            <SeoHead title={`${t('demo.titles.customer_detail')} ${customer.name}`} />
             <div className="demo-crumb">
                 <Link href={base}>{t('demo.titles.customers')}</Link>
                 <span>/</span>

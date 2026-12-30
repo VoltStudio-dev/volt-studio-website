@@ -57,7 +57,7 @@ export default function Contact({ formedAt }: ContactProps) {
 
     return (
         <>
-            <SeoHead title={t('meta.contact.title')} description={t('meta.contact.description')} />
+            <SeoHead title={t('meta.contact.title')} />
             <header className="page-header">
                 <div className="container">
                     <p className="eyebrow page-header__eyebrow">{t('nav.contact')}</p>

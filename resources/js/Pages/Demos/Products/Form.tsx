@@ -48,11 +48,7 @@ export default function ProductsForm({ product, categories }: { product: Product
 
     return (
         <>
-            <SeoHead
-                title={isEdit ? t('demo.titles.edit_product') : t('demo.titles.new_product')}
-                description={t('meta.demos.description')}
-                noindex
-            />
+            <SeoHead title={isEdit ? t('demo.titles.edit_product') : t('demo.titles.new_product')} />
             <div className="demo-crumb">
                 <Link href={base}>{t('demo.titles.products')}</Link>
                 <span>/</span>

@@ -42,11 +42,7 @@ export default function CustomersForm({ customer }: { customer: CustomerDetail |
 
     return (
         <>
-            <SeoHead
-                title={isEdit ? t('demo.titles.edit_customer') : t('demo.titles.new_customer')}
-                description={t('meta.demos.description')}
-                noindex
-            />
+            <SeoHead title={isEdit ? t('demo.titles.edit_customer') : t('demo.titles.new_customer')} />
             <div className="demo-crumb">
                 <Link href={base}>{t('demo.titles.customers')}</Link>
                 <span>/</span>

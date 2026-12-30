@@ -94,11 +94,7 @@ export default function OrdersForm({ order, defaultCustomerId, customers, produc
 
     return (
         <>
-            <SeoHead
-                title={isEdit ? t('demo.titles.edit_order') : t('demo.titles.new_order')}
-                description={t('meta.demos.description')}
-                noindex
-            />
+            <SeoHead title={isEdit ? t('demo.titles.edit_order') : t('demo.titles.new_order')} />
             <div className="demo-crumb">
                 <Link href={base}>{t('demo.titles.orders')}</Link>
                 <span>/</span>

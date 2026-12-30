@@ -73,6 +73,7 @@ return [
             'title' => 'Contact',
             'description' => 'Tell me which business process you want to organize or automate. I reply personally.',
         ],
+        'image_alt' => 'Volt Studio — small software studio in Banja Luka building business applications, automation and integrations.',
     ],
     'home' => [
         'hero' => [

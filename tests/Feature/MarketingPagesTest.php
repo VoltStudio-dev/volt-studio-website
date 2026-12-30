@@ -87,6 +87,7 @@ it('serves a valid sitemap and robots.txt with no demo subpages', function (): v
         ->assertHeader('Content-Type', 'application/xml')
         ->assertSee('/en/services')
         ->assertSee('hreflang="x-default"', false)
+        ->assertDontSee('<lastmod>', false)
         ->assertDontSee('/demos/orders');
 
     $this->get('/robots.txt')

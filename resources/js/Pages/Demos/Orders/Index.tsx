@@ -103,7 +103,7 @@ export default function OrdersIndex({ orders, filters, statuses, customers, summ
 
     return (
         <>
-            <SeoHead title={t('demo.titles.orders')} description={t('meta.demos.description')} noindex />
+            <SeoHead title={t('demo.titles.orders')} />
             <Flash />
             <div className="demo-head">
                 <div>

@@ -135,7 +135,7 @@ export default function ProductsIndex({ products, filters, categories, categoryL
 
     return (
         <>
-            <SeoHead title={t('demo.titles.products')} description={t('meta.demos.description')} noindex />
+            <SeoHead title={t('demo.titles.products')} />
             <Flash />
             <div className="demo-head">
                 <div>

@@ -82,7 +82,7 @@ export default function DashboardIndex({
 
     return (
         <>
-            <SeoHead title={t('demo.titles.dashboard')} description={t('meta.demos.description')} noindex />
+            <SeoHead title={t('demo.titles.dashboard')} />
             <Flash />
             <div className="demo-head">
                 <div>

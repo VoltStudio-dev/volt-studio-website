@@ -11,7 +11,7 @@ export default function About() {
 
     return (
         <>
-            <SeoHead title={t('meta.about.title')} description={t('meta.about.description')} />
+            <SeoHead title={t('meta.about.title')} />
             <header className="page-header">
                 <div className="container">
                     <p className="eyebrow page-header__eyebrow">{t('nav.about')}</p>

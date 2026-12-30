@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Volt Studio — mali software studio, Banja Luka">
+  <rect width="1200" height="630" fill="#F7F5F0"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#B4532A"/>
+  <text x="88" y="132" font-family="system-ui, sans-serif" font-size="22" letter-spacing="3" font-weight="600" fill="#B4532A">MALI SOFTWARE STUDIO · BANJA LUKA</text>
+  <text x="88" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="500" fill="#16191D">Volt Studio</text>
+  <text x="88" y="350" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#3E454E">Softver koji prati način na koji vaša firma radi.</text>
+  <line x1="88" y1="430" x2="1112" y2="430" stroke="#DDD8CE" stroke-width="2"/>
+  <text x="88" y="488" font-family="system-ui, sans-serif" font-size="24" fill="#5E666F">Poslovne aplikacije · Automatizacija · Integracije · Izvještaji</text>
+  <text x="88" y="548" font-family="system-ui, sans-serif" font-size="20" fill="#B4532A">Dva funkcionalna demo sistema →</text>
+</svg>

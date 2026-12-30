@@ -1,0 +1,44 @@
+# rsync exclude list for pushing code from your local machine to the server.
+# Usage (from the project root, see DEPLOY.md):
+#   rsync -avz --delete --exclude-from=deploy/rsync-excludes.txt \
+#       ./ deploy@SERVER_IP:/var/www/volt-studio/
+#
+# Excluded paths on the server are protected from --delete.
+# NOTE: public/build is deliberately NOT excluded — build locally, ship it.
+
+.git/
+.env
+.env.*
+node_modules/
+vendor/
+database/*.sqlite
+database/*.sqlite-shm
+database/*.sqlite-wal
+storage/logs/
+storage/framework/cache/data/
+storage/framework/sessions/
+storage/framework/views/
+storage/pail/
+# Compiled caches/manifests: local ones list dev packages (Boost, Pest) that
+# the server's --no-dev vendor lacks; let composer/artisan regenerate them.
+bootstrap/cache/*.php
+public/hot
+public/storage
+public/fonts-manifest.dev.json
+.phpunit.cache/
+.phpunit.result.cache
+.phpactor.json
+.idea/
+.vscode/
+.zed/
+.cursor/
+.codex/
+.claude/
+.agents/
+.mcp.json
+opencode.json
+boost.json
+auth.json
+*.log
+.DS_Store
+Thumbs.db

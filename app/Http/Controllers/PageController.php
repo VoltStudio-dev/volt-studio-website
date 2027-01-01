@@ -36,6 +36,11 @@ class PageController extends Controller
         return Inertia::render('About');
     }
 
+    public function privacy(): Response
+    {
+        return Inertia::render('Privacy');
+    }
+
     public function demosIndex(Request $request): Response
     {
         return Inertia::render('Demos/Index', [

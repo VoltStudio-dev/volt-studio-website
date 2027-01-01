@@ -17,7 +17,7 @@ class SitemapController extends Controller
 
     private function buildXml(): string
     {
-        $paths = ['/', '/services', '/about', '/demos', '/contact'];
+        $paths = ['/', '/services', '/about', '/demos', '/contact', '/privacy'];
         $base = rtrim((string) config('app.url'), '/');
         $lastmod = $this->lastmod();
         $lastmodXml = $lastmod !== null ? '<lastmod>'.$lastmod.'</lastmod>' : '';

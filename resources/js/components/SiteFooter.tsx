@@ -24,6 +24,7 @@ export function SiteFooter() {
                             <Link href={localePath('/demos', locale)}>{t('nav.demos')}</Link>
                             <Link href={localePath('/about', locale)}>{t('nav.about')}</Link>
                             <Link href={localePath('/contact', locale)}>{t('nav.contact')}</Link>
+                            <Link href={localePath('/privacy', locale)}>{t('nav.privacy')}</Link>
                         </div>
                     </div>
                     <div>

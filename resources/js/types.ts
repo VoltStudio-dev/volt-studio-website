@@ -16,6 +16,8 @@ export interface SiteConfig {
     phone_href: string;
     city: string;
     country: string;
+    linkedin_url: string | null;
+    github_url: string | null;
 }
 
 export interface SharedProps {

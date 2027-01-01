@@ -1,4 +1,4 @@
-import { useForm, usePage } from '@inertiajs/react';
+import { Link, useForm, usePage } from '@inertiajs/react';
 import type { SharedProps } from '../types';
 import { localePath, t } from '../lib/i18n';
 import { SeoHead } from '../components/SeoHead';
@@ -63,6 +63,7 @@ export default function Contact({ formedAt }: ContactProps) {
                     <p className="eyebrow page-header__eyebrow">{t('nav.contact')}</p>
                     <h1>{t('contact.title')}</h1>
                     <p className="lead page-header__lead">{t('contact.lead')}</p>
+                    <p className="small muted">{t('contact.response_promise')}</p>
                 </div>
             </header>
             <section className="section section--tight">
@@ -144,7 +145,10 @@ export default function Contact({ formedAt }: ContactProps) {
                                     {t('contact.form.submit')} <Icon name="arrow-right" />
                                 </Button>
                             </div>
-                            <p className="small muted" style={{ maxWidth: '58ch' }}>{t('contact.privacy')}</p>
+                            <p className="small muted" style={{ maxWidth: '58ch' }}>
+                                {t('contact.privacy')}{' '}
+                                <Link href={localePath('/privacy', locale)} className="text-link">{t('nav.privacy')}</Link>
+                            </p>
                         </form>
                     </div>
 

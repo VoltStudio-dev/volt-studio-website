@@ -35,13 +35,16 @@ export default function Home({ demoPreview, previewTotalBam, services }: HomePro
                             {t('home.hero.lead')}
                         </p>
                         <div className="hero__cta" data-reveal style={{ '--reveal-delay': '180ms' } as React.CSSProperties}>
-                            <Button href={localePath('/demos', locale)} variant="primary">
+                            <Button href={localePath('/contact', locale)} variant="primary">
                                 {t('home.hero.cta_primary')} <Icon name="arrow-right" />
                             </Button>
-                            <Button href={localePath('/contact', locale)} variant="secondary">
+                            <Button href={localePath('/demos', locale)} variant="secondary">
                                 {t('home.hero.cta_secondary')}
                             </Button>
                         </div>
+                        <p className="small muted" data-reveal style={{ '--reveal-delay': '210ms' } as React.CSSProperties}>
+                            {t('home.hero.offer_note')}
+                        </p>
                         <p className="hero__meta" data-reveal style={{ '--reveal-delay': '240ms' } as React.CSSProperties}>
                             {t('home.hero.meta')}
                         </p>

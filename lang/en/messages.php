@@ -7,6 +7,7 @@ return [
         'demos' => 'Demo projects',
         'about' => 'About',
         'contact' => 'Contact',
+        'privacy' => 'Privacy',
         'main_aria' => 'Main navigation',
         'open_menu' => 'Open menu',
         'close_menu' => 'Close menu',
@@ -54,24 +55,28 @@ return [
     ],
     'meta' => [
         'home' => [
-            'title' => 'Home',
+            'title' => 'Custom business software & process automation — Banja Luka',
             'description' => 'Small software studio in Banja Luka. Business applications, process automation, API integrations and reporting. Try two working demo systems.',
         ],
         'services' => [
-            'title' => 'Services',
+            'title' => 'Software development services for SMEs',
             'description' => 'Business applications, automation, integrations, reporting and software maintenance for small and medium companies.',
         ],
         'about' => [
-            'title' => 'About',
+            'title' => 'About — PHP/Laravel developer from Banja Luka',
             'description' => 'About me: about five years in PHP/Laravel and React, focused on concrete business problems and long-term collaboration.',
         ],
         'demos' => [
-            'title' => 'Demo projects',
+            'title' => 'Demo projects — business apps & reporting',
             'description' => 'Two functional demo systems with fictional data: order management and a business dashboard.',
         ],
         'contact' => [
-            'title' => 'Contact',
+            'title' => 'Contact — discuss automating your process',
             'description' => 'Tell me which business process you want to organize or automate. I reply personally.',
+        ],
+        'privacy' => [
+            'title' => 'Privacy',
+            'description' => 'How Volt Studio uses contact form data: no tracking, no newsletter, data is used only to answer your inquiry.',
         ],
         'image_alt' => 'Volt Studio — small software studio in Banja Luka building business applications, automation and integrations.',
     ],
@@ -80,9 +85,10 @@ return [
             'eyebrow' => 'Small software studio · Banja Luka',
             'title' => 'Software that fits the way your company works.',
             'lead' => 'I build business applications, automate repetitive processes, and connect existing systems. I don’t sell a fixed package: first I understand the concrete problem, then build what fits the way you work.',
-            'cta_primary' => 'Explore demo projects',
-            'cta_secondary' => 'Send an inquiry',
-            'meta' => 'Working independently · Projects, improvements or monthly support',
+            'cta_primary' => 'Book a free 20-minute call',
+            'cta_secondary' => 'Explore demo projects',
+            'offer_note' => 'No obligation — we walk through one process in your company that takes too much time, and afterwards you get a short written note of what could be simplified or automated. Useful even if we don’t end up working together.',
+            'meta' => 'Working independently · I reply within one business day',
         ],
         'preview' => [
             'title' => 'From the demo application',
@@ -214,6 +220,7 @@ return [
         'p2' => 'In recent years I’ve worked increasingly with owners and managers, not only with other developers. I start with a question rather than a technology: which business step is slow, inconsistent, or too dependent on one person. Then I choose the simplest solution that can be maintained.',
         'p3' => 'I work independently, so you know who you communicate with and who maintains the system. The goal is long-term collaboration, not a one-off delivery.',
         'tooling' => 'Tooling: PHP, Laravel, React, TypeScript, MySQL, PostgreSQL, Redis, MongoDB, ClickHouse, Docker, REST APIs.',
+        'links_title' => 'Where you can verify me',
         'cta_demos' => 'Explore demo projects',
         'cta_contact' => 'Send an inquiry',
     ],
@@ -230,6 +237,7 @@ return [
     'contact' => [
         'title' => 'Contact',
         'lead' => 'Tell me briefly which process you want to organize, automate or connect. I reply personally — no automated sequences.',
+        'response_promise' => 'I reply personally, within one business day.',
         'form' => [
             'legend' => 'Send an inquiry',
             'name' => 'Your name',
@@ -246,10 +254,19 @@ return [
             'phone_label' => 'Phone',
             'location_label' => 'Location',
         ],
-        'privacy' => 'No automated replies or newsletter; your details are used only to respond to your inquiry.',
+        'privacy' => 'No automated replies or newsletter; your details are used only to respond to your inquiry. For spam protection, a hashed IP address and the referrer tag are stored.',
         'success' => 'Thank you — your inquiry has been recorded. I’ll reply personally after reviewing it.',
         'throttled' => 'Too many attempts in a short time. Please wait a few minutes or email me directly at :email.',
         'too_fast' => 'Please review your message and try again.',
+    ],
+    'privacy' => [
+        'title' => 'Privacy',
+        'lead' => 'A short, plain overview of how I handle data you send through the contact form.',
+        'p1' => 'When you submit an inquiry through the contact form, I store your name, email address, phone and company if provided, the message text, submission time, and a hashed IP address for spam protection.',
+        'p2' => 'Your data is used only to respond to your inquiry. There is no newsletter, no automated message sequences, and no sharing of data for marketing purposes.',
+        'p3' => 'This site uses no analytics cookies and no visitor tracking.',
+        'p4' => 'I keep inquiries only as long as needed for the conversation about your inquiry. If you want your inquiry and data deleted, email me and I will do so.',
+        'p5' => 'For any questions about your data, email :email.',
     ],
     'footer' => [
         'positioning' => 'Small software studio · Banja Luka. Business applications, process automation and integrations.',

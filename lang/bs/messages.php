@@ -7,6 +7,7 @@ return [
         'demos' => 'Demo projekti',
         'about' => 'O meni',
         'contact' => 'Kontakt',
+        'privacy' => 'Privatnost',
         'main_aria' => 'Glavna navigacija',
         'open_menu' => 'Otvori meni',
         'close_menu' => 'Zatvori meni',
@@ -54,24 +55,28 @@ return [
     ],
     'meta' => [
         'home' => [
-            'title' => 'Početna',
+            'title' => 'Poslovni softver i automatizacija procesa — Banja Luka',
             'description' => 'Mali software studio iz Banje Luke. Poslovne aplikacije, automatizacija procesa, API integracije i izvještaji. Isprobajte dva funkcionalna demo sistema.',
         ],
         'services' => [
-            'title' => 'Usluge',
+            'title' => 'Usluge razvoja softvera za firme',
             'description' => 'Poslovne aplikacije, automatizacija, integracije, izvještaji i održavanje softvera za male i srednje firme.',
         ],
         'about' => [
-            'title' => 'O meni',
+            'title' => 'O meni — PHP/Laravel developer iz Banje Luke',
             'description' => 'O meni: oko pet godina iskustva u PHP/Laravel i Reactu, fokus na konkretne poslovne probleme i dugoročnu saradnju.',
         ],
         'demos' => [
-            'title' => 'Demo projekti',
+            'title' => 'Demo projekti — poslovne aplikacije i izvještaji',
             'description' => 'Dva funkcionalna demo sistema sa izmišljenim podacima: upravljanje narudžbama i poslovna kontrolna tabla.',
         ],
         'contact' => [
-            'title' => 'Kontakt',
+            'title' => 'Kontakt — razgovor o automatizaciji vašeg procesa',
             'description' => 'Napišite mi koji poslovni proces želite urediti ili automatizovati. Odgovaram lično.',
+        ],
+        'privacy' => [
+            'title' => 'Privatnost podataka',
+            'description' => 'Kako Volt Studio koristi podatke sa kontakt forme: bez praćenja, bez newslettera, podaci služe samo za odgovor na vaš upit.',
         ],
         'image_alt' => 'Volt Studio — mali software studio iz Banje Luke: poslovne aplikacije, automatizacija i integracije.',
     ],
@@ -80,9 +85,10 @@ return [
             'eyebrow' => 'Mali software studio · Banja Luka',
             'title' => 'Softver koji prati način na koji vaša firma radi.',
             'lead' => 'Gradim poslovne aplikacije, automatizujem ponavljajuće procese i povezujem postojeće sisteme. Ne prodajem gotov paket — prvo razumijem vaš konkretan problem, pa pravim rješenje koje se uklapa u vaš rad.',
-            'cta_primary' => 'Pogledaj demo projekte',
-            'cta_secondary' => 'Pošalji upit',
-            'meta' => 'Radim sam · Projektno, dogradnja ili mjesečno održavanje',
+            'cta_primary' => 'Zakažite besplatan razgovor od 20 minuta',
+            'cta_secondary' => 'Pogledaj demo projekte',
+            'offer_note' => 'Bez obaveza — na razgovoru zajedno prolazimo kroz jedan proces u vašoj firmi koji oduzima previše vremena, a na kraju dobijete kratak zapis šta bi se moglo pojednostaviti ili automatizovati. Korisno i ako ne sarađujemo.',
+            'meta' => 'Radim sam · Odgovaram u roku od jednog radnog dana',
         ],
         'preview' => [
             'title' => 'Prikaz iz demo aplikacije',
@@ -214,6 +220,7 @@ return [
         'p2' => 'Posljednjih godina sve više radim direktno sa vlasnicima i menadžerima, ne samo sa drugim developerima. Ne počinjem sa tehnologijom nego sa pitanjem: koji poslovni korak je spor, neujednačen ili previše zavisi od jedne osobe. Zatim biram najjednostavnije rješenje koje se može održati.',
         'p3' => 'Radim sam, pa znate s kim komunicirate i ko održava sistem. Cilj je dugoročna saradnja, ne jednokratna isporuka.',
         'tooling' => 'Radno okruženje: PHP, Laravel, React, TypeScript, MySQL, PostgreSQL, Redis, MongoDB, ClickHouse, Docker, REST API.',
+        'links_title' => 'Gdje me možete provjeriti',
         'cta_demos' => 'Pogledaj demo projekte',
         'cta_contact' => 'Pošalji upit',
     ],
@@ -230,6 +237,7 @@ return [
     'contact' => [
         'title' => 'Kontakt',
         'lead' => 'Ukratko napišite koji proces želite urediti, automatizovati ili povezati. Odgovaram lično — bez automatizovanih serija poruka.',
+        'response_promise' => 'Odgovaram lično, u roku od jednog radnog dana.',
         'form' => [
             'legend' => 'Pošalji upit',
             'name' => 'Vaše ime',
@@ -246,10 +254,19 @@ return [
             'phone_label' => 'Telefon',
             'location_label' => 'Mjesto',
         ],
-        'privacy' => 'Nema automatizovanih odgovora ni newslettera; podatke koristim samo da odgovorim na vaš upit.',
+        'privacy' => 'Nema automatizovanih odgovora ni newslettera; podatke koristim samo da odgovorim na vaš upit. Za zaštitu od spama čuva se sažetak IP adrese i oznaka iz koje je veze upit poslan.',
         'success' => 'Hvala, upit je zabilježen. Odgovoriću vam lično čim ga pregledam.',
         'throttled' => 'Previše pokušaja u kratkom vremenu. Sačekajte nekoliko minuta ili mi pišite direktno na :email.',
         'too_fast' => 'Molimo provjerite poruku i pokušajte ponovo.',
+    ],
+    'privacy' => [
+        'title' => 'Privatnost podataka',
+        'lead' => 'Kratko i jasno kako postupam sa podacima koje pošaljete preko kontakt forme.',
+        'p1' => 'Kada pošaljete upit putem kontakt forme, čuvam ime, e-mail adresu, telefon i firmu ako ih navedete, tekst poruke, vrijeme slanja i sažetak (hash) IP adrese za zaštitu od spama.',
+        'p2' => 'Podatke koristim isključivo da odgovorim na vaš upit. Nema newslettera, automatizovanih serija poruka ni dijeljenja podataka u marketinške svrhe.',
+        'p3' => 'Na ovoj stranici nema analitičkih kolačića ni praćenja posjetilaca.',
+        'p4' => 'Upite čuvam samo onoliko dugo koliko je potrebno za razgovor o vašem upitu. Ako želite da vaš upit i podatke obrišem, javite mi e-mailom i to ću uraditi.',
+        'p5' => 'Za sva pitanja o vašim podacima pišite na :email.',
     ],
     'footer' => [
         'positioning' => 'Mali software studio · Banja Luka. Poslovne aplikacije, automatizacija procesa i integracije.',

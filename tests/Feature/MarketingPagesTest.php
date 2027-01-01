@@ -13,6 +13,8 @@ it('renders all marketing pages with the right Inertia components', function ():
     $this->get('/demos')->assertOk()->assertInertia(fn (Assert $p) => $p->component('Demos/Index'));
     $this->get('/contact')->assertOk()->assertInertia(fn (Assert $p) => $p->component('Contact'));
     $this->get('/en/contact')->assertOk()->assertInertia(fn (Assert $p) => $p->component('Contact'));
+    $this->get('/privacy')->assertOk()->assertInertia(fn (Assert $p) => $p->component('Privacy'));
+    $this->get('/en/privacy')->assertOk()->assertInertia(fn (Assert $p) => $p->component('Privacy'));
 });
 
 it('computes the home preview from seeded demo data', function (): void {
@@ -54,7 +56,7 @@ it('shows centralized site config values and never forbidden company names', fun
 
     $forbidden = ['An'.'Go', 'Termo'.'metal', 'Tor'.'inex', 'Elektro'.'frigo', 'Inter'.'metal'];
 
-    foreach (['/', '/services', '/about', '/demos', '/contact', '/en', '/en/demos/orders'] as $path) {
+    foreach (['/', '/services', '/about', '/demos', '/contact', '/privacy', '/en', '/en/demos/orders', '/en/privacy'] as $path) {
         $page = $this->get($path)->assertOk();
         $content = $page->getContent().' '.json_encode($page->inertiaProps());
 
@@ -86,6 +88,7 @@ it('serves a valid sitemap and robots.txt with no demo subpages', function (): v
         ->assertOk()
         ->assertHeader('Content-Type', 'application/xml')
         ->assertSee('/en/services')
+        ->assertSee('/en/privacy')
         ->assertSee('hreflang="x-default"', false)
         ->assertDontSee('<lastmod>', false)
         ->assertDontSee('/demos/orders');

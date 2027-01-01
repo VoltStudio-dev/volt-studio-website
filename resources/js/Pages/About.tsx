@@ -26,6 +26,23 @@ export default function About() {
                         <p>{t('about.p3')}</p>
                     </div>
                     <p className="tooling-line">{t('about.tooling')}</p>
+                    {(site.linkedin_url || site.github_url) && (
+                        <div style={{ marginTop: 'var(--s3)' }}>
+                            <p className="eyebrow" style={{ marginBottom: 'var(--s1)' }}>{t('about.links_title')}</p>
+                            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--s2)' }}>
+                                {site.linkedin_url && (
+                                    <a href={site.linkedin_url} className="text-link" target="_blank" rel="noopener noreferrer">
+                                        LinkedIn
+                                    </a>
+                                )}
+                                {site.github_url && (
+                                    <a href={site.github_url} className="text-link" target="_blank" rel="noopener noreferrer">
+                                        GitHub
+                                    </a>
+                                )}
+                            </div>
+                        </div>
+                    )}
                     <div className="cta-actions">
                         <Button href={localePath('/demos', locale)} variant="primary">
                             {t('about.cta_demos')} <Icon name="arrow-right" />

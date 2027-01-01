@@ -25,6 +25,7 @@ $register = function (string $prefix): void {
         Route::get('/contact', [ContactController::class, 'create'])->name($name('contact.create'));
         Route::post('/contact', [ContactController::class, 'store'])
             ->middleware(['throttle:contact', ContactSpamGuard::class]);
+        Route::get('/privacy', [PageController::class, 'privacy'])->name($name('privacy'));
 
         Route::get('/demos/dashboard', [DashboardController::class, 'index']);
         Route::get('/demos/orders', [OrderController::class, 'index']);

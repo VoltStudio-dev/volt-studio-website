@@ -13,6 +13,7 @@ final class Seo
         'about' => 'about',
         'demos' => 'demos',
         'contact' => 'contact',
+        'privacy' => 'privacy',
     ];
 
     /**
@@ -118,7 +119,7 @@ final class Seo
             ],
         ];
 
-        if (in_array($normalized, ['services', 'about', 'demos', 'contact'], true)) {
+        if (in_array($normalized, ['services', 'about', 'demos', 'contact', 'privacy'], true)) {
             $graph[] = [
                 '@type' => 'BreadcrumbList',
                 'itemListElement' => [

@@ -21,4 +21,6 @@ return [
         'en' => 'Bosnia and Herzegovina',
     ],
     'notify_email' => (bool) env('SITE_NOTIFY_EMAIL', false),
+    'linkedin_url' => env('SITE_LINKEDIN_URL') ?: null,
+    'github_url' => env('SITE_GITHUB_URL') ?: null,
 ];
